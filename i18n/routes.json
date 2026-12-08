@@ -1,0 +1,355 @@
+{
+ "_ui": {
+  "en": {
+   "guides": "Guides",
+   "home": "Clip Studio converter (all formats)"
+  },
+  "fr": {
+   "guides": "Guides",
+   "home": "Convertisseur Clip Studio (tous les formats)"
+  },
+  "de": {
+   "guides": "Anleitungen",
+   "home": "Clip-Studio-Konverter (alle Formate)"
+  },
+  "it": {
+   "guides": "Guide",
+   "home": "Convertitore Clip Studio (tutti i formati)"
+  },
+  "nl": {
+   "guides": "Handleidingen",
+   "home": "Clip Studio-converter (alle formaten)"
+  }
+ },
+ "psd": {
+  "en": {
+   "slug": "clip-to-psd",
+   "title": "CLIP to PSD converter online – Clip Studio Paint file to layered PSD, free",
+   "desc": "Convert a Clip Studio Paint .clip file to a layered PSD online: layer names, folders, opacity, blend modes, clipping and masks kept, full size. Free, nothing uploaded.",
+   "h1": "Convert .clip to PSD online",
+   "lead": "Drop your Clip Studio Paint .clip file below and download a layered PSD at full resolution: layer names and order, folders, opacity, blend modes, clipping and layer masks are kept. It opens in Photoshop, Krita, GIMP, Affinity Photo and Photopea. No Clip Studio, no account, no watermark.",
+   "how_h": "How to convert a .clip file to PSD",
+   "steps": [
+    "Drop one or more .clip files in the box above (or click “Choose files”). The conversion runs in your browser: nothing is uploaded.",
+    "Check the size and the layer list. Anything that cannot be kept exactly (correction layers, layer effects) is listed under the file.",
+    "Click PSD to download the layered file, named like the .clip file.",
+    "If you do have Clip Studio Paint, File › Save as › .psd does the same; this page is for when you don’t, or when a friend or client sent you a .clip."
+   ]
+  },
+  "fr": {
+   "slug": "convertir-clip-en-psd",
+   "title": "Convertir CLIP en PSD en ligne – fichier Clip Studio Paint en PSD avec calques, gratuit",
+   "desc": "Convertissez un fichier .clip de Clip Studio Paint en PSD avec ses calques, en ligne : noms, dossiers, opacité, modes de fusion, masques, en pleine taille. Gratuit, rien n’est envoyé.",
+   "h1": "Convertir un fichier .clip en PSD",
+   "lead": "Déposez votre fichier .clip de Clip Studio Paint ci-dessous et téléchargez un PSD avec calques en pleine résolution : noms et ordre des calques, dossiers, opacité, modes de fusion, masques d’écrêtage et masques de calque sont conservés. Il s’ouvre dans Photoshop, Krita, GIMP, Affinity Photo et Photopea. Sans Clip Studio, sans compte, sans filigrane.",
+   "how_h": "Convertir un .clip en PSD, étape par étape",
+   "steps": [
+    "Déposez un ou plusieurs fichiers .clip dans le cadre ci-dessus (ou cliquez sur « Choisir des fichiers »). La conversion se fait dans votre navigateur : rien n’est envoyé.",
+    "Vérifiez la taille et la liste des calques. Ce qui ne peut pas être conservé à l’identique (calques de correction, effets de calque) est indiqué sous le fichier.",
+    "Cliquez sur PSD pour télécharger le fichier avec ses calques, au même nom que le .clip.",
+    "Si vous avez Clip Studio Paint, Fichier › Enregistrer sous › .psd fait la même chose ; cette page sert quand vous ne l’avez pas, ou qu’on vous a envoyé un .clip."
+   ]
+  },
+  "de": {
+   "slug": "clip-in-psd-umwandeln",
+   "title": "CLIP in PSD umwandeln – Clip-Studio-Paint-Datei online in PSD mit Ebenen, kostenlos",
+   "desc": "Clip Studio Paint .clip-Dateien online in PSD mit Ebenen umwandeln: Ebenennamen, Ordner, Deckkraft, Füllmethoden und Masken bleiben erhalten, volle Größe. Kostenlos, nichts wird hochgeladen.",
+   "h1": "CLIP-Datei in PSD umwandeln",
+   "lead": "Ziehen Sie Ihre Clip-Studio-Paint-Datei (.clip) unten hinein und laden Sie eine PSD mit Ebenen in voller Auflösung herunter: Ebenennamen und Reihenfolge, Ordner, Deckkraft, Füllmethoden, Schnittmasken und Ebenenmasken bleiben erhalten. Sie öffnet sich in Photoshop, Krita, GIMP, Affinity Photo und Photopea. Ohne Clip Studio, ohne Konto, ohne Wasserzeichen.",
+   "how_h": "So wandeln Sie eine .clip-Datei in PSD um",
+   "steps": [
+    "Eine oder mehrere .clip-Dateien in das Feld oben ziehen (oder „Dateien auswählen“ klicken). Die Umwandlung läuft im Browser: nichts wird hochgeladen.",
+    "Größe und Ebenenliste prüfen. Was sich nicht exakt übernehmen lässt (Korrekturebenen, Ebeneneffekte), steht unter der Datei.",
+    "Auf PSD klicken: Die Datei mit allen Ebenen wird unter dem Namen der .clip-Datei gespeichert.",
+    "Wer Clip Studio Paint hat, kann auch Datei › Speichern unter › .psd wählen; diese Seite ist für alle ohne Clip Studio, oder wenn Sie eine .clip-Datei geschickt bekommen haben."
+   ]
+  },
+  "it": {
+   "slug": "convertire-clip-in-psd",
+   "title": "Convertire CLIP in PSD online – file Clip Studio Paint in PSD con livelli, gratis",
+   "desc": "Converti un file .clip di Clip Studio Paint in PSD con livelli, online: nomi, cartelle, opacità, metodi di fusione e maschere conservati, a piena risoluzione. Gratis, nulla viene caricato.",
+   "h1": "Convertire un file .clip in PSD",
+   "lead": "Trascina qui sotto il tuo file .clip di Clip Studio Paint e scarica un PSD con livelli a piena risoluzione: nomi e ordine dei livelli, cartelle, opacità, metodi di fusione, maschere di ritaglio e maschere di livello sono conservati. Si apre in Photoshop, Krita, GIMP, Affinity Photo e Photopea. Senza Clip Studio, senza account, senza filigrana.",
+   "how_h": "Come convertire un file .clip in PSD",
+   "steps": [
+    "Trascina uno o più file .clip nel riquadro qui sopra (o clicca su “Scegli file”). La conversione avviene nel browser: nulla viene caricato.",
+    "Controlla dimensioni ed elenco dei livelli. Ciò che non può essere conservato identico (livelli di correzione, effetti di livello) è indicato sotto il file.",
+    "Clicca su PSD per scaricare il file con i livelli, con lo stesso nome del .clip.",
+    "Se hai Clip Studio Paint, File › Salva con nome › .psd fa la stessa cosa; questa pagina serve quando non ce l’hai, o quando ti hanno mandato un .clip."
+   ]
+  },
+  "nl": {
+   "slug": "clip-naar-psd",
+   "title": "CLIP naar PSD omzetten online – Clip Studio Paint-bestand naar PSD met lagen, gratis",
+   "desc": "Zet een .clip-bestand van Clip Studio Paint online om naar PSD met lagen: laagnamen, mappen, dekking, overvloeimodi en maskers blijven behouden, volledige grootte. Gratis, er wordt niets geüpload.",
+   "h1": "Een .clip-bestand omzetten naar PSD",
+   "lead": "Sleep je Clip Studio Paint-bestand (.clip) hieronder en download een PSD met lagen op volledige resolutie: laagnamen en volgorde, mappen, dekking, overvloeimodi, uitknipmaskers en laagmaskers blijven behouden. Hij opent in Photoshop, Krita, GIMP, Affinity Photo en Photopea. Zonder Clip Studio, zonder account, zonder watermerk.",
+   "how_h": "Zo zet je een .clip-bestand om naar PSD",
+   "steps": [
+    "Sleep een of meer .clip-bestanden in het vak hierboven (of klik op „Bestanden kiezen”). De omzetting gebeurt in je browser: er wordt niets geüpload.",
+    "Controleer de grootte en de lagenlijst. Wat niet exact behouden kan worden (correctielagen, laageffecten) staat onder het bestand.",
+    "Klik op PSD om het bestand met lagen te downloaden, met dezelfde naam als de .clip.",
+    "Heb je Clip Studio Paint, dan doet Bestand › Opslaan als › .psd hetzelfde; deze pagina is voor als je het niet hebt, of als iemand je een .clip stuurde."
+   ]
+  }
+ },
+ "png": {
+  "en": {
+   "slug": "clip-to-png",
+   "title": "CLIP to PNG converter – Clip Studio Paint file to PNG online, full size, free",
+   "desc": "Convert a Clip Studio Paint .clip file to a PNG online: the full-size flattened image with transparency, or every layer as its own PNG in a ZIP. Free, nothing uploaded.",
+   "h1": "Convert .clip to PNG online",
+   "lead": "Drop a .clip file below and download it as a PNG at full resolution, with transparency, ready to post, print or send. Or get every layer as a separate PNG in one ZIP, for animation, stickers or another editor. No Clip Studio needed.",
+   "how_h": "How to convert a .clip file to PNG",
+   "steps": [
+    "Drop one or more .clip files in the box above. Nothing leaves your computer.",
+    "Click PNG for the whole picture flattened at full size, or “Each layer as PNG (ZIP)” for one PNG per layer, numbered from top to bottom.",
+    "The PNG is drawn from the layers by this page. Correction layers and layer effects are not applied: if your picture uses them, the PSD keeps all layers so you can finish it in an editor."
+   ]
+  },
+  "fr": {
+   "slug": "convertir-clip-en-png",
+   "title": "Convertir CLIP en PNG – fichier Clip Studio Paint en PNG en ligne, pleine taille, gratuit",
+   "desc": "Convertissez un fichier .clip de Clip Studio Paint en PNG en ligne : l’image aplatie en pleine taille avec transparence, ou chaque calque en PNG dans un ZIP. Gratuit, rien n’est envoyé.",
+   "h1": "Convertir un fichier .clip en PNG",
+   "lead": "Déposez un fichier .clip ci-dessous et téléchargez-le en PNG en pleine résolution, avec la transparence, prêt à publier, imprimer ou envoyer. Ou récupérez chaque calque dans son propre PNG, dans un seul ZIP. Sans Clip Studio.",
+   "how_h": "Convertir un .clip en PNG, étape par étape",
+   "steps": [
+    "Déposez un ou plusieurs fichiers .clip dans le cadre ci-dessus. Rien ne quitte votre ordinateur.",
+    "Cliquez sur PNG pour l’image entière aplatie en pleine taille, ou sur « Chaque calque en PNG (ZIP) » pour un PNG par calque, numérotés de haut en bas.",
+    "Le PNG est recomposé par cette page à partir des calques. Les calques de correction et effets de calque ne sont pas appliqués : si votre dessin en utilise, le PSD garde tous les calques pour finir dans un logiciel."
+   ]
+  },
+  "de": {
+   "slug": "clip-in-png-umwandeln",
+   "title": "CLIP in PNG umwandeln – Clip-Studio-Paint-Datei online als PNG, volle Größe, kostenlos",
+   "desc": "Clip Studio Paint .clip-Dateien online in PNG umwandeln: das ganze Bild in voller Größe mit Transparenz, oder jede Ebene als eigene PNG im ZIP. Kostenlos, nichts wird hochgeladen.",
+   "h1": "CLIP-Datei in PNG umwandeln",
+   "lead": "Ziehen Sie eine .clip-Datei unten hinein und laden Sie sie als PNG in voller Auflösung mit Transparenz herunter, zum Posten, Drucken oder Verschicken. Oder jede Ebene als eigene PNG in einem ZIP. Ohne Clip Studio.",
+   "how_h": "So wandeln Sie eine .clip-Datei in PNG um",
+   "steps": [
+    "Eine oder mehrere .clip-Dateien in das Feld oben ziehen. Nichts verlässt Ihren Computer.",
+    "Auf PNG klicken für das ganze Bild in voller Größe, oder auf „Jede Ebene als PNG (ZIP)“ für eine PNG pro Ebene, von oben nach unten nummeriert.",
+    "Die PNG wird von dieser Seite aus den Ebenen zusammengesetzt. Korrekturebenen und Ebeneneffekte werden nicht angewendet: Nutzt Ihr Bild sie, enthält die PSD alle Ebenen zum Fertigstellen im Bildprogramm."
+   ]
+  },
+  "it": {
+   "slug": "convertire-clip-in-png",
+   "title": "Convertire CLIP in PNG – file Clip Studio Paint in PNG online, piena risoluzione, gratis",
+   "desc": "Converti un file .clip di Clip Studio Paint in PNG online: l’immagine intera a piena risoluzione con trasparenza, o ogni livello in un PNG dentro uno ZIP. Gratis, nulla viene caricato.",
+   "h1": "Convertire un file .clip in PNG",
+   "lead": "Trascina un file .clip qui sotto e scaricalo in PNG a piena risoluzione, con trasparenza, pronto da pubblicare, stampare o inviare. Oppure ottieni ogni livello come PNG separato, in un unico ZIP. Senza Clip Studio.",
+   "how_h": "Come convertire un file .clip in PNG",
+   "steps": [
+    "Trascina uno o più file .clip nel riquadro qui sopra. Nulla lascia il tuo computer.",
+    "Clicca su PNG per l’immagine intera a piena risoluzione, o su “Ogni livello in PNG (ZIP)” per un PNG per livello, numerati dall’alto in basso.",
+    "Il PNG è ricomposto da questa pagina a partire dai livelli. Livelli di correzione ed effetti di livello non vengono applicati: se il disegno li usa, il PSD conserva tutti i livelli per finirlo in un editor."
+   ]
+  },
+  "nl": {
+   "slug": "clip-naar-png",
+   "title": "CLIP naar PNG omzetten – Clip Studio Paint-bestand online naar PNG, volledige grootte, gratis",
+   "desc": "Zet een .clip-bestand van Clip Studio Paint online om naar PNG: de hele afbeelding op volledige grootte met transparantie, of elke laag als aparte PNG in een ZIP. Gratis, niets geüpload.",
+   "h1": "Een .clip-bestand omzetten naar PNG",
+   "lead": "Sleep een .clip-bestand hieronder en download het als PNG op volledige resolutie, met transparantie, klaar om te posten, te printen of te versturen. Of krijg elke laag als aparte PNG in één ZIP. Zonder Clip Studio.",
+   "how_h": "Zo zet je een .clip-bestand om naar PNG",
+   "steps": [
+    "Sleep een of meer .clip-bestanden in het vak hierboven. Er verlaat niets je computer.",
+    "Klik op PNG voor de hele afbeelding op volledige grootte, of op „Elke laag als PNG (ZIP)” voor één PNG per laag, genummerd van boven naar beneden.",
+    "De PNG wordt door deze pagina uit de lagen samengesteld. Correctielagen en laageffecten worden niet toegepast: gebruikt je tekening die, dan bevat de PSD alle lagen om af te werken in een tekenprogramma."
+   ]
+  }
+ },
+ "without": {
+  "en": {
+   "slug": "open-clip-file-without-clip-studio",
+   "title": "How to open a .clip file without Clip Studio Paint – free, on PC, Mac or phone",
+   "desc": "No Clip Studio Paint? Open a .clip file in your browser: see the picture and its layers, and save it as a layered PSD or a PNG. Free, nothing uploaded.",
+   "h1": "Open a .clip file without Clip Studio",
+   "lead": "A .clip file only opens in Clip Studio Paint. If you don’t have it (a client, a friend or an old project sent you the file), drop it below: you see the size, the layers and the preview saved in the file, and you can save it as a layered PSD or a PNG that any program opens.",
+   "how_h": "How to open a .clip file without Clip Studio Paint",
+   "steps": [
+    "Drop the .clip file in the box above, in Chrome, Edge, Firefox or Safari on a computer.",
+    "The page shows the preview Clip Studio stored in the file, the size and the list of layers.",
+    "Download PNG to view, post or print the picture, or PSD to edit it with its layers in Photoshop, Krita, GIMP, Affinity Photo or Photopea.",
+    "Why other programs can’t open it: a .clip file is a container holding a small SQLite database that describes the layers, and the pixels in compressed tiles. Only Clip Studio and tools like this page read it."
+   ]
+  }
+ },
+ "photoshop": {
+  "en": {
+   "slug": "open-clip-file-in-photoshop",
+   "title": "Open a Clip Studio .clip file in Photoshop – convert to layered PSD, free",
+   "desc": "Photoshop cannot open .clip files. Convert the Clip Studio Paint file to a layered PSD in your browser and open it in Photoshop with its layers, folders and masks. Free.",
+   "h1": "Open a .clip file in Photoshop",
+   "lead": "Photoshop does not read Clip Studio Paint’s .clip format. Drop the file below to turn it into a PSD, Photoshop’s own format, with layer names, folders, opacity, blend modes, clipping and layer masks, then open it in Photoshop as usual.",
+   "how_h": "How to open a .clip file in Photoshop",
+   "steps": [
+    "Drop the .clip file in the box above. Nothing is uploaded.",
+    "Click PSD and save the file.",
+    "In Photoshop: File › Open, pick the PSD. Layers, folders and masks are there, with Clip Studio’s clipping turned into clipping masks.",
+    "Text, vector and gradient layers arrive as pixel layers; correction layers arrive empty, named as in Clip Studio, so you can recreate them with Photoshop adjustment layers."
+   ]
+  },
+  "fr": {
+   "slug": "ouvrir-fichier-clip-dans-photoshop",
+   "title": "Ouvrir un fichier Clip Studio (.clip) dans Photoshop – conversion en PSD avec calques, gratuit",
+   "desc": "Photoshop n’ouvre pas les fichiers .clip. Convertissez le fichier Clip Studio Paint en PSD avec calques dans votre navigateur, puis ouvrez-le dans Photoshop. Gratuit.",
+   "h1": "Ouvrir un fichier .clip dans Photoshop",
+   "lead": "Photoshop ne lit pas le format .clip de Clip Studio Paint. Déposez le fichier ci-dessous pour le transformer en PSD, le format de Photoshop, avec noms des calques, dossiers, opacité, modes de fusion, masques d’écrêtage et masques de calque, puis ouvrez-le dans Photoshop comme d’habitude.",
+   "how_h": "Ouvrir un .clip dans Photoshop, étape par étape",
+   "steps": [
+    "Déposez le fichier .clip dans le cadre ci-dessus. Rien n’est envoyé.",
+    "Cliquez sur PSD et enregistrez le fichier.",
+    "Dans Photoshop : Fichier › Ouvrir, choisissez le PSD. Calques, dossiers et masques sont là ; l’écrêtage de Clip Studio devient des masques d’écrêtage.",
+    "Les calques de texte, vectoriels et de dégradé arrivent en pixels ; les calques de correction arrivent vides, avec leur nom, pour les refaire en calques de réglage dans Photoshop."
+   ]
+  },
+  "de": {
+   "slug": "clip-datei-in-photoshop-oeffnen",
+   "title": "Clip-Studio-Datei (.clip) in Photoshop öffnen – in PSD mit Ebenen umwandeln, kostenlos",
+   "desc": "Photoshop kann .clip-Dateien nicht öffnen. Wandeln Sie die Clip-Studio-Paint-Datei im Browser in eine PSD mit Ebenen um und öffnen Sie sie in Photoshop. Kostenlos.",
+   "h1": "CLIP-Datei in Photoshop öffnen",
+   "lead": "Photoshop liest das .clip-Format von Clip Studio Paint nicht. Ziehen Sie die Datei unten hinein, um sie in eine PSD umzuwandeln, das Photoshop-Format, mit Ebenennamen, Ordnern, Deckkraft, Füllmethoden, Schnittmasken und Ebenenmasken, und öffnen Sie sie dann wie gewohnt in Photoshop.",
+   "how_h": "So öffnen Sie eine .clip-Datei in Photoshop",
+   "steps": [
+    "Die .clip-Datei in das Feld oben ziehen. Nichts wird hochgeladen.",
+    "Auf PSD klicken und die Datei speichern.",
+    "In Photoshop: Datei › Öffnen, die PSD wählen. Ebenen, Ordner und Masken sind da; das Clipping aus Clip Studio wird zu Schnittmasken.",
+    "Text-, Vektor- und Verlaufsebenen kommen als Pixelebenen an; Korrekturebenen kommen leer mit ihrem Namen an, damit Sie sie als Einstellungsebenen in Photoshop neu anlegen können."
+   ]
+  },
+  "it": {
+   "slug": "aprire-file-clip-in-photoshop",
+   "title": "Aprire un file Clip Studio Paint (.clip) in Photoshop – conversione in PSD con livelli, gratis",
+   "desc": "Photoshop non apre i file .clip. Converti il file di Clip Studio Paint in PSD con livelli nel browser, poi aprilo in Photoshop. Gratis, nulla viene caricato.",
+   "h1": "Aprire un file .clip in Photoshop",
+   "lead": "Photoshop non legge il formato .clip di Clip Studio Paint. Trascina il file qui sotto per trasformarlo in PSD, il formato di Photoshop, con nomi dei livelli, cartelle, opacità, metodi di fusione, maschere di ritaglio e maschere di livello, poi aprilo in Photoshop come al solito.",
+   "how_h": "Come aprire un file .clip in Photoshop",
+   "steps": [
+    "Trascina il file .clip nel riquadro qui sopra. Nulla viene caricato.",
+    "Clicca su PSD e salva il file.",
+    "In Photoshop: File › Apri, scegli il PSD. Livelli, cartelle e maschere ci sono; il ritaglio di Clip Studio diventa maschere di ritaglio.",
+    "I livelli di testo, vettoriali e sfumatura arrivano come pixel; i livelli di correzione arrivano vuoti, con il loro nome, per rifarli come livelli di regolazione in Photoshop."
+   ]
+  },
+  "nl": {
+   "slug": "clip-bestand-openen-in-photoshop",
+   "title": "Clip Studio-bestand (.clip) openen in Photoshop – omzetten naar PSD met lagen, gratis",
+   "desc": "Photoshop kan geen .clip-bestanden openen. Zet het Clip Studio Paint-bestand in je browser om naar een PSD met lagen en open het in Photoshop. Gratis.",
+   "h1": "Een .clip-bestand openen in Photoshop",
+   "lead": "Photoshop leest het .clip-formaat van Clip Studio Paint niet. Sleep het bestand hieronder om het om te zetten naar PSD, het formaat van Photoshop, met laagnamen, mappen, dekking, overvloeimodi, uitknipmaskers en laagmaskers, en open het daarna gewoon in Photoshop.",
+   "how_h": "Zo open je een .clip-bestand in Photoshop",
+   "steps": [
+    "Sleep het .clip-bestand in het vak hierboven. Er wordt niets geüpload.",
+    "Klik op PSD en bewaar het bestand.",
+    "In Photoshop: Bestand › Openen, kies de PSD. Lagen, mappen en maskers zijn er; het uitknippen uit Clip Studio wordt uitknipmaskers.",
+    "Tekst-, vector- en verlooplagen komen binnen als pixellagen; correctielagen komen leeg binnen met hun naam, zodat je ze in Photoshop als aanpassingslagen opnieuw maakt."
+   ]
+  }
+ },
+ "krita": {
+  "en": {
+   "slug": "open-clip-file-in-krita",
+   "title": "Open a Clip Studio .clip file in Krita – convert to PSD with layers, free",
+   "desc": "Krita cannot open Clip Studio Paint .clip files. Convert the file to a layered PSD in your browser, then open it in Krita with its layers and groups. Free, nothing uploaded.",
+   "h1": "Open a .clip file in Krita",
+   "lead": "Krita opens PSD files with their layers, but not Clip Studio Paint’s .clip format. Drop the .clip file below, download the PSD, and open that in Krita: layer names, groups, opacity, blend modes and masks come along.",
+   "how_h": "How to open a .clip file in Krita",
+   "steps": [
+    "Drop the .clip file in the box above. Nothing is uploaded.",
+    "Click PSD and save the file.",
+    "In Krita: File › Open, pick the PSD. Each Clip Studio layer is a paint layer, folders are group layers.",
+    "Clipped layers come as PSD clipping masks; check them in Krita’s layer docker, as Krita handles clipping differently from Clip Studio."
+   ]
+  },
+  "fr": {
+   "slug": "ouvrir-fichier-clip-dans-krita",
+   "title": "Ouvrir un fichier Clip Studio (.clip) dans Krita – conversion en PSD avec calques, gratuit",
+   "desc": "Krita n’ouvre pas les fichiers .clip de Clip Studio Paint. Convertissez-le en PSD avec calques dans votre navigateur, puis ouvrez-le dans Krita. Gratuit, rien n’est envoyé.",
+   "h1": "Ouvrir un fichier .clip dans Krita",
+   "lead": "Krita ouvre les PSD avec leurs calques, mais pas le format .clip de Clip Studio Paint. Déposez le fichier .clip ci-dessous, téléchargez le PSD et ouvrez-le dans Krita : noms des calques, groupes, opacité, modes de fusion et masques suivent.",
+   "how_h": "Ouvrir un .clip dans Krita, étape par étape",
+   "steps": [
+    "Déposez le fichier .clip dans le cadre ci-dessus. Rien n’est envoyé.",
+    "Cliquez sur PSD et enregistrez le fichier.",
+    "Dans Krita : Fichier › Ouvrir, choisissez le PSD. Chaque calque Clip Studio devient un calque de peinture, les dossiers des groupes.",
+    "Les calques écrêtés arrivent en masques d’écrêtage PSD ; vérifiez-les dans le panneau des calques, Krita gère l’écrêtage autrement que Clip Studio."
+   ]
+  },
+  "de": {
+   "slug": "clip-datei-in-krita-oeffnen",
+   "title": "Clip-Studio-Datei (.clip) in Krita öffnen – in PSD mit Ebenen umwandeln, kostenlos",
+   "desc": "Krita öffnet keine .clip-Dateien von Clip Studio Paint. Wandeln Sie die Datei im Browser in eine PSD mit Ebenen um und öffnen Sie sie in Krita. Kostenlos, nichts wird hochgeladen.",
+   "h1": "CLIP-Datei in Krita öffnen",
+   "lead": "Krita öffnet PSD-Dateien mit Ebenen, aber nicht das .clip-Format von Clip Studio Paint. Ziehen Sie die .clip-Datei unten hinein, laden Sie die PSD herunter und öffnen Sie diese in Krita: Ebenennamen, Gruppen, Deckkraft, Füllmethoden und Masken kommen mit.",
+   "how_h": "So öffnen Sie eine .clip-Datei in Krita",
+   "steps": [
+    "Die .clip-Datei in das Feld oben ziehen. Nichts wird hochgeladen.",
+    "Auf PSD klicken und die Datei speichern.",
+    "In Krita: Datei › Öffnen, die PSD wählen. Jede Clip-Studio-Ebene wird eine Malebene, Ordner werden Gruppenebenen.",
+    "Geclippte Ebenen kommen als PSD-Schnittmasken an; prüfen Sie sie im Ebenen-Docker, Krita behandelt Clipping anders als Clip Studio."
+   ]
+  }
+ },
+ "gimp": {
+  "en": {
+   "slug": "open-clip-file-in-gimp",
+   "title": "Open a Clip Studio .clip file in GIMP – convert to PSD with layers, free",
+   "desc": "GIMP cannot open Clip Studio Paint .clip files. Convert the file to a layered PSD in your browser, then open it in GIMP with its layers. Free, nothing uploaded.",
+   "h1": "Open a .clip file in GIMP",
+   "lead": "GIMP opens PSD files with their layers and layer groups, but not Clip Studio Paint’s .clip format. Drop the .clip file below, download the PSD, and open it in GIMP. Or download each layer as a PNG and open them as layers.",
+   "how_h": "How to open a .clip file in GIMP",
+   "steps": [
+    "Drop the .clip file in the box above. Nothing is uploaded.",
+    "Click PSD and save the file.",
+    "In GIMP: File › Open, pick the PSD. Layers, groups, opacity and masks are kept.",
+    "A few Clip Studio blend modes have no exact GIMP equivalent and may look slightly different; the PNG from this page shows the intended result."
+   ]
+  },
+  "fr": {
+   "slug": "ouvrir-fichier-clip-dans-gimp",
+   "title": "Ouvrir un fichier Clip Studio (.clip) dans GIMP – conversion en PSD avec calques, gratuit",
+   "desc": "GIMP n’ouvre pas les fichiers .clip de Clip Studio Paint. Convertissez-le en PSD avec calques dans votre navigateur, puis ouvrez-le dans GIMP. Gratuit, rien n’est envoyé.",
+   "h1": "Ouvrir un fichier .clip dans GIMP",
+   "lead": "GIMP ouvre les PSD avec leurs calques et groupes, mais pas le format .clip de Clip Studio Paint. Déposez le fichier .clip ci-dessous, téléchargez le PSD et ouvrez-le dans GIMP. Ou téléchargez chaque calque en PNG.",
+   "how_h": "Ouvrir un .clip dans GIMP, étape par étape",
+   "steps": [
+    "Déposez le fichier .clip dans le cadre ci-dessus. Rien n’est envoyé.",
+    "Cliquez sur PSD et enregistrez le fichier.",
+    "Dans GIMP : Fichier › Ouvrir, choisissez le PSD. Calques, groupes, opacité et masques sont conservés.",
+    "Quelques modes de fusion de Clip Studio n’ont pas d’équivalent exact dans GIMP et peuvent différer un peu ; le PNG de cette page montre le rendu voulu."
+   ]
+  },
+  "de": {
+   "slug": "clip-datei-in-gimp-oeffnen",
+   "title": "Clip-Studio-Datei (.clip) in GIMP öffnen – in PSD mit Ebenen umwandeln, kostenlos",
+   "desc": "GIMP öffnet keine .clip-Dateien von Clip Studio Paint. Wandeln Sie die Datei im Browser in eine PSD mit Ebenen um und öffnen Sie sie in GIMP. Kostenlos, nichts wird hochgeladen.",
+   "h1": "CLIP-Datei in GIMP öffnen",
+   "lead": "GIMP öffnet PSD-Dateien mit Ebenen und Ebenengruppen, aber nicht das .clip-Format von Clip Studio Paint. Ziehen Sie die .clip-Datei unten hinein, laden Sie die PSD herunter und öffnen Sie sie in GIMP. Oder laden Sie jede Ebene als PNG herunter.",
+   "how_h": "So öffnen Sie eine .clip-Datei in GIMP",
+   "steps": [
+    "Die .clip-Datei in das Feld oben ziehen. Nichts wird hochgeladen.",
+    "Auf PSD klicken und die Datei speichern.",
+    "In GIMP: Datei › Öffnen, die PSD wählen. Ebenen, Gruppen, Deckkraft und Masken bleiben erhalten.",
+    "Einige Füllmethoden von Clip Studio haben in GIMP keine exakte Entsprechung und sehen leicht anders aus; die PNG dieser Seite zeigt das gewollte Ergebnis."
+   ]
+  }
+ },
+ "procreate": {
+  "en": {
+   "slug": "open-clip-file-in-procreate",
+   "title": "Open a Clip Studio .clip file in Procreate – convert to layered PSD, free",
+   "desc": "Procreate cannot import .clip files, but it imports PSD with layers. Convert the Clip Studio Paint file to PSD in your browser, then import it on the iPad. Free.",
+   "h1": "Open a .clip file in Procreate",
+   "lead": "Procreate does not read Clip Studio Paint’s .clip files, but it imports layered PSD files. Drop the .clip file below (on a computer or the iPad itself), download the PSD, and import it in Procreate with its layers.",
+   "how_h": "How to open a .clip file in Procreate",
+   "steps": [
+    "Drop the .clip file in the box above. On an iPad, open this page in Safari and pick the file from Files.",
+    "Click PSD and save the file to Files (or AirDrop it from your computer).",
+    "In the Procreate gallery: Import, pick the PSD. The layers come in as Procreate layers.",
+    "Procreate limits the number of layers by canvas size and iPad memory: a very large file with many layers may not import whole. Converting on the iPad itself works best for small and medium canvases; use a computer for big ones."
+   ]
+  }
+ }
+}
