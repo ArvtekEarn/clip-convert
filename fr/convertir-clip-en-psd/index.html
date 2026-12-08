@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convertir CLIP en PSD en ligne – fichier Clip Studio Paint en PSD avec calques, gratuit</title>
+<meta name="description" content="Convertissez un fichier .clip de Clip Studio Paint en PSD avec ses calques, en ligne : noms, dossiers, opacité, modes de fusion, masques, en pleine taille. Gratuit, rien n’est envoyé.">
+<link rel="canonical" href="https://arvtekearn.github.io/clip-convert/fr/convertir-clip-en-psd/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/clip-convert/clip-to-psd/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/clip-convert/fr/convertir-clip-en-psd/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/clip-convert/de/clip-in-psd-umwandeln/">
+<link rel="alternate" hreflang="it" href="https://arvtekearn.github.io/clip-convert/it/convertire-clip-in-psd/">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/clip-convert/nl/clip-naar-psd/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/clip-convert/clip-to-psd/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv canvas, .pv img { width: 100%; height: 280px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  .layers { font-size:.85rem; color: var(--mute); max-height: 160px; overflow:auto; margin: 6px 0; }
+  progress { width: 100%; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
+  ul.notes { font-size: .9rem; margin: 6px 0; padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="../../fr/"><strong>Clip Studio → PSD</strong></a>
+    <nav><a href="../../clip-to-psd/" hreflang="en">EN</a> <a href="../../fr/convertir-clip-en-psd/" aria-current="page" hreflang="fr">FR</a> <a href="../../de/clip-in-psd-umwandeln/" hreflang="de">DE</a> <a href="../../it/convertire-clip-in-psd/" hreflang="it">IT</a> <a href="../../nl/clip-naar-psd/" hreflang="nl">NL</a></nav>
+  </header>
+  <h1>Convertir un fichier .clip en PSD</h1>
+  <p class="lead">Déposez votre fichier .clip de Clip Studio Paint ci-dessous et téléchargez un PSD avec calques en pleine résolution : noms et ordre des calques, dossiers, opacité, modes de fusion, masques d’écrêtage et masques de calque sont conservés. Il s’ouvre dans Photoshop, Krita, GIMP, Affinity Photo et Photopea. Sans Clip Studio, sans compte, sans filigrane.</p>
+  <div id="drop">
+    <p><strong>Déposez vos fichiers .clip ici</strong></p>
+    <p class="small">ou</p>
+    <label class="btn">Choisir des fichiers<input id="pick" type="file" accept=".clip" multiple hidden></label>
+    <p class="small">Vos fichiers ne quittent jamais votre ordinateur : la conversion se fait dans votre navigateur.</p>
+  </div>
+  <div id="files"></div>
+  <h2>Convertir un .clip en PSD, étape par étape</h2>
+  <ol><li>Déposez un ou plusieurs fichiers .clip dans le cadre ci-dessus (ou cliquez sur « Choisir des fichiers »). La conversion se fait dans votre navigateur : rien n’est envoyé.</li><li>Vérifiez la taille et la liste des calques. Ce qui ne peut pas être conservé à l’identique (calques de correction, effets de calque) est indiqué sous le fichier.</li><li>Cliquez sur PSD pour télécharger le fichier avec ses calques, au même nom que le .clip.</li><li>Si vous avez Clip Studio Paint, Fichier › Enregistrer sous › .psd fait la même chose ; cette page sert quand vous ne l’avez pas, ou qu’on vous a envoyé un .clip.</li></ol>
+  <h2>Questions</h2>
+  <details><summary>Comment ouvrir un fichier .clip sans Clip Studio Paint ?</summary><p>Le .clip est le format propre à Clip Studio Paint : un conteneur avec une petite base de données des calques et les pixels en tuiles compressées. Les autres logiciels ne savent pas l’ouvrir. Cette page le lit dans votre navigateur et vous donne des fichiers standard : un PSD avec calques que Photoshop, Krita, GIMP, Affinity Photo et Photopea ouvrent, ou un PNG.</p></details>
+  <details><summary>C’est vraiment gratuit ? Y a-t-il une limite de taille ?</summary><p>Oui, gratuit, en pleine résolution, sans filigrane ni inscription. La seule limite est la mémoire de votre ordinateur : les très grandes toiles avec beaucoup de calques passent mieux dans un navigateur d’ordinateur.</p></details>
+  <details><summary>Qu’est-ce qui est conservé dans le PSD ?</summary><p>Les noms et l’ordre des calques, les dossiers (ouverts ou fermés), la visibilité, l’opacité, les modes de fusion, l’écrêtage, le verrouillage de la transparence et les masques de calque, aussi sur les dossiers. La couleur du papier et les calques de remplissage deviennent des calques normaux. Les calques de texte, vectoriels et de dégradé deviennent des pixels, à partir de l’image enregistrée par Clip Studio dans le fichier. Les calques de correction (niveaux, courbe de tons…) sont gardés vides et non appliqués ; les effets de calque comme la bordure ne sont pas dessinés. Les calques de brouillon sont masqués.</p></details>
+  <details><summary>Mes dessins sont-ils envoyés quelque part ?</summary><p>Non. Tout se passe dans votre navigateur, en JavaScript ; rien n’est envoyé à un serveur. Une fois la page chargée, la conversion marche même hors ligne.</p></details>
+  <details><summary>Pourquoi le PNG diffère-t-il un peu de Clip Studio ?</summary><p>Le PNG est dessiné par cette page à partir des calques. Les calques de correction et les effets de calque ne sont pas appliqués, et quelques modes de fusion (Ajouter (lueur), Densité couleur - (lueur)) sont approchés. Le PSD contient tous les calques : vous pouvez corriger le reste dans votre logiciel.</p></details>
+  <details><summary>Et les BD, les animations et les projets .cmc ?</summary><p>Chaque page d’une BD Clip Studio est un fichier .clip à part : déposez les pages voulues. Les timelines d’animation et les objets 3D ne sont pas convertis ; les calques, si.</p></details>
+  <details><summary>Peut-on reconvertir un PSD en .clip ?</summary><p>Oui, dans Clip Studio Paint lui-même : Fichier › Ouvrir accepte les PSD avec leurs calques.</p></details>
+  <footer><nav class="guides" aria-label="Guides"><strong>Guides:</strong> <a href="../../fr/">Convertisseur Clip Studio (tous les formats)</a> · <a href="../../fr/convertir-clip-en-psd/" aria-current="page">Convertir un fichier .clip en PSD</a> · <a href="../../fr/convertir-clip-en-png/">Convertir un fichier .clip en PNG</a> · <a href="../../fr/ouvrir-fichier-clip-dans-photoshop/">Ouvrir un fichier .clip dans Photoshop</a> · <a href="../../fr/ouvrir-fichier-clip-dans-krita/">Ouvrir un fichier .clip dans Krita</a> · <a href="../../fr/ouvrir-fichier-clip-dans-gimp/">Ouvrir un fichier .clip dans GIMP</a></nav><p>Gratuit et open source. Sans lien avec Celsys ; Clip Studio Paint est leur marque. Connaissance du format issue de clip_to_psd, clip_studio_paint_tool et clipstudio.js (MIT). <a href="https://github.com/ArvtekEarn/clip-convert">Code source</a></p></footer>
+</main>
+<script>window.T = {"lang": "fr", "path": "fr/convertir-clip-en-psd/", "title": "Convertir CLIP en PSD en ligne – fichier Clip Studio Paint en PSD avec calques, gratuit", "desc": "Convertissez un fichier .clip de Clip Studio Paint en PSD avec ses calques, en ligne : noms, dossiers, opacité, modes de fusion, masques, en pleine taille. Gratuit, rien n’est envoyé.", "h1": "Convertir un fichier .clip en PSD", "lead": "Déposez votre fichier .clip de Clip Studio Paint ci-dessous et téléchargez un PSD avec calques en pleine résolution : noms et ordre des calques, dossiers, opacité, modes de fusion, masques d’écrêtage et masques de calque sont conservés. Il s’ouvre dans Photoshop, Krita, GIMP, Affinity Photo et Photopea. Sans Clip Studio, sans compte, sans filigrane.", "drop": "Déposez vos fichiers .clip ici", "pick": "Choisir des fichiers", "private": "Vos fichiers ne quittent jamais votre ordinateur : la conversion se fait dans votre navigateur.", "working": "En cours…", "hidden": "masqué", "layers_n": "calques", "preview": "Aperçu enregistré dans le fichier", "layer_list": "Calques", "layered": "(avec calques)", "layers_zip": "Chaque calque en PNG (ZIP)", "err_bad": "Impossible de lire ce fichier. Est-ce bien un fichier .clip enregistré par Clip Studio Paint ?", "err_mem": "Pas assez de mémoire dans ce navigateur pour une toile aussi grande. Essayez un navigateur d’ordinateur (Chrome, Edge, Firefox).", "note_mono": "Calques monochromes ou en niveaux de gris : pas encore pris en charge, laissés vides", "note_filter": "Calques de correction : gardés par leur nom mais non appliqués", "note_text": "Calques de texte : gardés en pixels", "note_vector": "Calques vectoriels : gardés en pixels", "note_gradient": "Calques de dégradé : gardés en pixels", "note_effect": "Effets de calque (bordure) : non appliqués", "note_draft": "Calques de brouillon : masqués, comme à l’export de Clip Studio", "how_h": "Convertir un .clip en PSD, étape par étape", "how_1": "Enregistrez votre dessin dans Clip Studio Paint comme d’habitude (.clip), ou récupérez le fichier .clip depuis le cloud, un ami ou un client.", "how_2": "Déposez le fichier ici. Vous voyez la taille, les calques et l’aperçu enregistré dans le fichier.", "how_3": "Téléchargez ce qu’il vous faut : un PSD pour Photoshop, Krita, GIMP, Affinity ou Photopea, un PNG pour publier ou imprimer, ou tous les calques en PNG.", "faq_h": "Questions", "q1": "Comment ouvrir un fichier .clip sans Clip Studio Paint ?", "a1": "Le .clip est le format propre à Clip Studio Paint : un conteneur avec une petite base de données des calques et les pixels en tuiles compressées. Les autres logiciels ne savent pas l’ouvrir. Cette page le lit dans votre navigateur et vous donne des fichiers standard : un PSD avec calques que Photoshop, Krita, GIMP, Affinity Photo et Photopea ouvrent, ou un PNG.", "q2": "C’est vraiment gratuit ? Y a-t-il une limite de taille ?", "a2": "Oui, gratuit, en pleine résolution, sans filigrane ni inscription. La seule limite est la mémoire de votre ordinateur : les très grandes toiles avec beaucoup de calques passent mieux dans un navigateur d’ordinateur.", "q3": "Qu’est-ce qui est conservé dans le PSD ?", "a3": "Les noms et l’ordre des calques, les dossiers (ouverts ou fermés), la visibilité, l’opacité, les modes de fusion, l’écrêtage, le verrouillage de la transparence et les masques de calque, aussi sur les dossiers. La couleur du papier et les calques de remplissage deviennent des calques normaux. Les calques de texte, vectoriels et de dégradé deviennent des pixels, à partir de l’image enregistrée par Clip Studio dans le fichier. Les calques de correction (niveaux, courbe de tons…) sont gardés vides et non appliqués ; les effets de calque comme la bordure ne sont pas dessinés. Les calques de brouillon sont masqués.", "q4": "Mes dessins sont-ils envoyés quelque part ?", "a4": "Non. Tout se passe dans votre navigateur, en JavaScript ; rien n’est envoyé à un serveur. Une fois la page chargée, la conversion marche même hors ligne.", "q5": "Pourquoi le PNG diffère-t-il un peu de Clip Studio ?", "a5": "Le PNG est dessiné par cette page à partir des calques. Les calques de correction et les effets de calque ne sont pas appliqués, et quelques modes de fusion (Ajouter (lueur), Densité couleur - (lueur)) sont approchés. Le PSD contient tous les calques : vous pouvez corriger le reste dans votre logiciel.", "q6": "Et les BD, les animations et les projets .cmc ?", "a6": "Chaque page d’une BD Clip Studio est un fichier .clip à part : déposez les pages voulues. Les timelines d’animation et les objets 3D ne sont pas convertis ; les calques, si.", "q7": "Peut-on reconvertir un PSD en .clip ?", "a7": "Oui, dans Clip Studio Paint lui-même : Fichier › Ouvrir accepte les PSD avec leurs calques.", "foot": "Gratuit et open source. Sans lien avec Celsys ; Clip Studio Paint est leur marque. Connaissance du format issue de clip_to_psd, clip_studio_paint_tool et clipstudio.js (MIT).", "src": "Code source", "or": "ou", "home_path": "fr/"};</script>
+<script type="module" src="../../app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Convertir un fichier .clip en PSD", "url": "https://arvtekearn.github.io/clip-convert/fr/convertir-clip-en-psd/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Convertissez un fichier .clip de Clip Studio Paint en PSD avec ses calques, en ligne : noms, dossiers, opacité, modes de fusion, masques, en pleine taille. Gratuit, rien n’est envoyé."}</script>
+</body>
+</html>

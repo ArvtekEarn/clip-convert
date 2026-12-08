@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLIP to PSD converter – open Clip Studio Paint .clip files without Clip Studio, free</title>
+<meta name="description" content="Convert Clip Studio Paint .clip files to a layered PSD or a PNG in your browser: layer names, folders, opacity, blend modes, clipping and masks kept. Free, full size, nothing is uploaded.">
+<link rel="canonical" href="https://arvtekearn.github.io/clip-convert/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/clip-convert/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/clip-convert/fr/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/clip-convert/de/">
+<link rel="alternate" hreflang="it" href="https://arvtekearn.github.io/clip-convert/it/">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/clip-convert/nl/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/clip-convert/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv canvas, .pv img { width: 100%; height: 280px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  .layers { font-size:.85rem; color: var(--mute); max-height: 160px; overflow:auto; margin: 6px 0; }
+  progress { width: 100%; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
+  ul.notes { font-size: .9rem; margin: 6px 0; padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="./"><strong>Clip Studio → PSD</strong></a>
+    <nav><a href="" aria-current="page" hreflang="en">EN</a> <a href="fr/" hreflang="fr">FR</a> <a href="de/" hreflang="de">DE</a> <a href="it/" hreflang="it">IT</a> <a href="nl/" hreflang="nl">NL</a></nav>
+  </header>
+  <h1>Clip Studio Paint .clip to PSD and PNG, free</h1>
+  <p class="lead">Drop a .clip file here and get a layered PSD at full size, with layer names, folders, opacity, blend modes, clipping and layer masks, ready for Photoshop, Krita, GIMP, Affinity or Photopea. Or a flat PNG, or every layer as its own PNG. Free, no account, no watermark, no Clip Studio needed.</p>
+  <div id="drop">
+    <p><strong>Drop .clip files here</strong></p>
+    <p class="small">or</p>
+    <label class="btn">Choose files<input id="pick" type="file" accept=".clip" multiple hidden></label>
+    <p class="small">Your files never leave your computer: the conversion runs in your browser.</p>
+  </div>
+  <div id="files"></div>
+  <h2>How it works</h2>
+  <ol><li>Save your artwork in Clip Studio Paint as usual (.clip), or download the .clip file from the cloud, a friend or a client.</li><li>Drop the file here. You see the size, the layers and the preview stored in the file.</li><li>Download what you need: a PSD for Photoshop, Krita, GIMP, Affinity or Photopea, a PNG for posting or printing, or all layers as PNG files.</li></ol>
+  <h2>Questions</h2>
+  <details><summary>How do I open a .clip file without Clip Studio Paint?</summary><p>A .clip file is Clip Studio Paint’s own format: a container with a small database of layers and the pixels in compressed tiles. Other programs cannot open it. This page reads it in your browser and gives you standard files: a layered PSD that Photoshop, Krita, GIMP, Affinity Photo and Photopea open, or a PNG.</p></details>
+  <details><summary>Is it really free? Is there a size limit?</summary><p>Yes, free, at full resolution, with no watermark and no sign-up. The only limit is your computer’s memory: very large canvases with many layers work best in a desktop browser.</p></details>
+  <details><summary>What is kept in the PSD?</summary><p>Layer names and order, folders (open or closed), visibility, opacity, blend modes, clipping, alpha lock and layer masks, also on folders. The paper colour and fill layers become normal layers. Text, vector and gradient layers become pixels, from the image Clip Studio saved in the file. Correction layers (levels, tone curve…) are kept as empty layers and not applied; layer effects such as border are not drawn. Draft layers are hidden.</p></details>
+  <details><summary>Are my drawings uploaded?</summary><p>No. Everything happens in your browser, in JavaScript; nothing is sent to a server. Once the page is loaded you can even convert offline.</p></details>
+  <details><summary>Why does the PNG look slightly different from Clip Studio?</summary><p>The PNG is drawn by this page from the layers. Correction layers and layer effects are not applied, and a few blend modes (Add (glow), Glow dodge) are approximated. The PSD carries every layer, so you can fix the rest in your editor.</p></details>
+  <details><summary>Does it work with comics, animations and .cmc projects?</summary><p>Each page of a Clip Studio comic is its own .clip file: drop the pages you need. Animation timelines and 3D objects are not converted; the layers are.</p></details>
+  <details><summary>Can I convert PSD back to .clip?</summary><p>Yes, in Clip Studio Paint itself: File › Open accepts PSD files with their layers.</p></details>
+  <footer><nav class="guides" aria-label="Guides"><strong>Guides:</strong> <a href="clip-to-psd/">Convert .clip to PSD online</a> · <a href="clip-to-png/">Convert .clip to PNG online</a> · <a href="open-clip-file-without-clip-studio/">Open a .clip file without Clip Studio</a> · <a href="open-clip-file-in-photoshop/">Open a .clip file in Photoshop</a> · <a href="open-clip-file-in-krita/">Open a .clip file in Krita</a> · <a href="open-clip-file-in-gimp/">Open a .clip file in GIMP</a> · <a href="open-clip-file-in-procreate/">Open a .clip file in Procreate</a></nav><p>Free and open source. Not affiliated with Celsys. Clip Studio Paint is their trademark. File format knowledge from clip_to_psd, clip_studio_paint_tool and clipstudio.js (MIT). <a href="https://github.com/ArvtekEarn/clip-convert">Source code</a></p></footer>
+</main>
+<script>window.T = {"lang": "en", "path": "", "title": "CLIP to PSD converter – open Clip Studio Paint .clip files without Clip Studio, free", "desc": "Convert Clip Studio Paint .clip files to a layered PSD or a PNG in your browser: layer names, folders, opacity, blend modes, clipping and masks kept. Free, full size, nothing is uploaded.", "h1": "Clip Studio Paint .clip to PSD and PNG, free", "lead": "Drop a .clip file here and get a layered PSD at full size, with layer names, folders, opacity, blend modes, clipping and layer masks, ready for Photoshop, Krita, GIMP, Affinity or Photopea. Or a flat PNG, or every layer as its own PNG. Free, no account, no watermark, no Clip Studio needed.", "drop": "Drop .clip files here", "pick": "Choose files", "private": "Your files never leave your computer: the conversion runs in your browser.", "working": "Working…", "hidden": "hidden", "layers_n": "layers", "preview": "Preview saved in the file", "layer_list": "Layers", "layered": "(layered)", "layers_zip": "Each layer as PNG (ZIP)", "err_bad": "Could not read this file. Is it a .clip file saved by Clip Studio Paint?", "err_mem": "Not enough memory in this browser for a canvas this big. Try a desktop browser (Chrome, Edge, Firefox).", "note_mono": "Monochrome or grayscale layers: not supported yet, left empty", "note_filter": "Correction (adjustment) layers: kept by name but not applied", "note_text": "Text layers: kept as pixels", "note_vector": "Vector layers: kept as pixels", "note_gradient": "Gradient layers: kept as pixels", "note_effect": "Layer effects (border): not applied", "note_draft": "Draft layers: hidden, as Clip Studio does on export", "how_h": "How it works", "how_1": "Save your artwork in Clip Studio Paint as usual (.clip), or download the .clip file from the cloud, a friend or a client.", "how_2": "Drop the file here. You see the size, the layers and the preview stored in the file.", "how_3": "Download what you need: a PSD for Photoshop, Krita, GIMP, Affinity or Photopea, a PNG for posting or printing, or all layers as PNG files.", "faq_h": "Questions", "q1": "How do I open a .clip file without Clip Studio Paint?", "a1": "A .clip file is Clip Studio Paint’s own format: a container with a small database of layers and the pixels in compressed tiles. Other programs cannot open it. This page reads it in your browser and gives you standard files: a layered PSD that Photoshop, Krita, GIMP, Affinity Photo and Photopea open, or a PNG.", "q2": "Is it really free? Is there a size limit?", "a2": "Yes, free, at full resolution, with no watermark and no sign-up. The only limit is your computer’s memory: very large canvases with many layers work best in a desktop browser.", "q3": "What is kept in the PSD?", "a3": "Layer names and order, folders (open or closed), visibility, opacity, blend modes, clipping, alpha lock and layer masks, also on folders. The paper colour and fill layers become normal layers. Text, vector and gradient layers become pixels, from the image Clip Studio saved in the file. Correction layers (levels, tone curve…) are kept as empty layers and not applied; layer effects such as border are not drawn. Draft layers are hidden.", "q4": "Are my drawings uploaded?", "a4": "No. Everything happens in your browser, in JavaScript; nothing is sent to a server. Once the page is loaded you can even convert offline.", "q5": "Why does the PNG look slightly different from Clip Studio?", "a5": "The PNG is drawn by this page from the layers. Correction layers and layer effects are not applied, and a few blend modes (Add (glow), Glow dodge) are approximated. The PSD carries every layer, so you can fix the rest in your editor.", "q6": "Does it work with comics, animations and .cmc projects?", "a6": "Each page of a Clip Studio comic is its own .clip file: drop the pages you need. Animation timelines and 3D objects are not converted; the layers are.", "q7": "Can I convert PSD back to .clip?", "a7": "Yes, in Clip Studio Paint itself: File › Open accepts PSD files with their layers.", "foot": "Free and open source. Not affiliated with Celsys. Clip Studio Paint is their trademark. File format knowledge from clip_to_psd, clip_studio_paint_tool and clipstudio.js (MIT).", "src": "Source code", "or": "or", "home_path": ""};</script>
+<script type="module" src="app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Clip Studio Paint .clip to PSD and PNG, free", "url": "https://arvtekearn.github.io/clip-convert/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Convert Clip Studio Paint .clip files to a layered PSD or a PNG in your browser: layer names, folders, opacity, blend modes, clipping and masks kept. Free, full size, nothing is uploaded."}</script>
+</body>
+</html>

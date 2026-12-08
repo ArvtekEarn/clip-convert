@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLIP naar PNG omzetten – Clip Studio Paint-bestand online naar PNG, volledige grootte, gratis</title>
+<meta name="description" content="Zet een .clip-bestand van Clip Studio Paint online om naar PNG: de hele afbeelding op volledige grootte met transparantie, of elke laag als aparte PNG in een ZIP. Gratis, niets geüpload.">
+<link rel="canonical" href="https://arvtekearn.github.io/clip-convert/nl/clip-naar-png/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/clip-convert/clip-to-png/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/clip-convert/fr/convertir-clip-en-png/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/clip-convert/de/clip-in-png-umwandeln/">
+<link rel="alternate" hreflang="it" href="https://arvtekearn.github.io/clip-convert/it/convertire-clip-in-png/">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/clip-convert/nl/clip-naar-png/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/clip-convert/clip-to-png/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv canvas, .pv img { width: 100%; height: 280px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  .layers { font-size:.85rem; color: var(--mute); max-height: 160px; overflow:auto; margin: 6px 0; }
+  progress { width: 100%; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
+  ul.notes { font-size: .9rem; margin: 6px 0; padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="../../nl/"><strong>Clip Studio → PSD</strong></a>
+    <nav><a href="../../clip-to-png/" hreflang="en">EN</a> <a href="../../fr/convertir-clip-en-png/" hreflang="fr">FR</a> <a href="../../de/clip-in-png-umwandeln/" hreflang="de">DE</a> <a href="../../it/convertire-clip-in-png/" hreflang="it">IT</a> <a href="../../nl/clip-naar-png/" aria-current="page" hreflang="nl">NL</a></nav>
+  </header>
+  <h1>Een .clip-bestand omzetten naar PNG</h1>
+  <p class="lead">Sleep een .clip-bestand hieronder en download het als PNG op volledige resolutie, met transparantie, klaar om te posten, te printen of te versturen. Of krijg elke laag als aparte PNG in één ZIP. Zonder Clip Studio.</p>
+  <div id="drop">
+    <p><strong>Sleep .clip-bestanden hierheen</strong></p>
+    <p class="small">of</p>
+    <label class="btn">Bestanden kiezen<input id="pick" type="file" accept=".clip" multiple hidden></label>
+    <p class="small">Je bestanden verlaten nooit je computer: de omzetting gebeurt in je browser.</p>
+  </div>
+  <div id="files"></div>
+  <h2>Zo zet je een .clip-bestand om naar PNG</h2>
+  <ol><li>Sleep een of meer .clip-bestanden in het vak hierboven. Er verlaat niets je computer.</li><li>Klik op PNG voor de hele afbeelding op volledige grootte, of op „Elke laag als PNG (ZIP)” voor één PNG per laag, genummerd van boven naar beneden.</li><li>De PNG wordt door deze pagina uit de lagen samengesteld. Correctielagen en laageffecten worden niet toegepast: gebruikt je tekening die, dan bevat de PSD alle lagen om af te werken in een tekenprogramma.</li></ol>
+  <h2>Vragen</h2>
+  <details><summary>Hoe open ik een .clip-bestand zonder Clip Studio Paint?</summary><p>.clip is het eigen formaat van Clip Studio Paint: een container met een kleine database van lagen en de pixels in gecomprimeerde tegels. Andere programma’s openen het niet. Deze pagina leest het in je browser en geeft je standaardbestanden: een PSD met lagen die Photoshop, Krita, GIMP, Affinity Photo en Photopea openen, of een PNG.</p></details>
+  <details><summary>Is het echt gratis? Is er een maximale grootte?</summary><p>Ja, gratis, op volledige resolutie, zonder watermerk en zonder aanmelden. De enige grens is het geheugen van je computer: heel grote canvassen met veel lagen werken het best in een desktopbrowser.</p></details>
+  <details><summary>Wat blijft er in de PSD behouden?</summary><p>Laagnamen en volgorde, mappen (open of dicht), zichtbaarheid, dekking, overvloeimodi, uitknippen, transparantievergrendeling en laagmaskers, ook op mappen. De papierkleur en opvullagen worden gewone lagen. Tekst-, vector- en verlooplagen worden pixels, uit het beeld dat Clip Studio in het bestand bewaart. Correctielagen (niveaus, tooncurve…) blijven als lege lagen en worden niet toegepast; laageffecten zoals een rand worden niet getekend. Schetslagen worden verborgen.</p></details>
+  <details><summary>Worden mijn tekeningen geüpload?</summary><p>Nee. Alles gebeurt in je browser, in JavaScript; er wordt niets naar een server gestuurd. Zodra de pagina geladen is, werkt het zelfs offline.</p></details>
+  <details><summary>Waarom ziet de PNG er iets anders uit dan in Clip Studio?</summary><p>De PNG wordt door deze pagina uit de lagen getekend. Correctielagen en laageffecten worden niet toegepast, en enkele overvloeimodi (Toevoegen (gloed), Kleur tegenhouden (gloed)) worden benaderd. De PSD bevat alle lagen, de rest pas je aan in je programma.</p></details>
+  <details><summary>Werkt het met strips, animaties en .cmc-projecten?</summary><p>Elke pagina van een Clip Studio-strip is een eigen .clip-bestand: sleep de pagina’s die je nodig hebt hierheen. Animatietijdlijnen en 3D-objecten worden niet omgezet; de lagen wel.</p></details>
+  <details><summary>Kan ik een PSD terugzetten naar .clip?</summary><p>Ja, in Clip Studio Paint zelf: Bestand › Openen leest PSD-bestanden met hun lagen.</p></details>
+  <footer><nav class="guides" aria-label="Handleidingen"><strong>Handleidingen:</strong> <a href="../../nl/">Clip Studio-converter (alle formaten)</a> · <a href="../../nl/clip-naar-psd/">Een .clip-bestand omzetten naar PSD</a> · <a href="../../nl/clip-naar-png/" aria-current="page">Een .clip-bestand omzetten naar PNG</a> · <a href="../../nl/clip-bestand-openen-in-photoshop/">Een .clip-bestand openen in Photoshop</a></nav><p>Gratis en open source. Niet verbonden aan Celsys; Clip Studio Paint is hun handelsmerk. Kennis van het formaat uit clip_to_psd, clip_studio_paint_tool en clipstudio.js (MIT). <a href="https://github.com/ArvtekEarn/clip-convert">Broncode</a></p></footer>
+</main>
+<script>window.T = {"lang": "nl", "path": "nl/clip-naar-png/", "title": "CLIP naar PNG omzetten – Clip Studio Paint-bestand online naar PNG, volledige grootte, gratis", "desc": "Zet een .clip-bestand van Clip Studio Paint online om naar PNG: de hele afbeelding op volledige grootte met transparantie, of elke laag als aparte PNG in een ZIP. Gratis, niets geüpload.", "h1": "Een .clip-bestand omzetten naar PNG", "lead": "Sleep een .clip-bestand hieronder en download het als PNG op volledige resolutie, met transparantie, klaar om te posten, te printen of te versturen. Of krijg elke laag als aparte PNG in één ZIP. Zonder Clip Studio.", "drop": "Sleep .clip-bestanden hierheen", "pick": "Bestanden kiezen", "private": "Je bestanden verlaten nooit je computer: de omzetting gebeurt in je browser.", "working": "Bezig…", "hidden": "verborgen", "layers_n": "lagen", "preview": "Voorbeeld opgeslagen in het bestand", "layer_list": "Lagen", "layered": "(met lagen)", "layers_zip": "Elke laag als PNG (ZIP)", "err_bad": "Dit bestand kan niet worden gelezen. Is het een .clip-bestand uit Clip Studio Paint?", "err_mem": "Niet genoeg geheugen in deze browser voor zo’n groot canvas. Probeer een desktopbrowser (Chrome, Edge, Firefox).", "note_mono": "Monochrome of grijswaardenlagen: nog niet ondersteund, leeg gelaten", "note_filter": "Correctielagen: met naam behouden maar niet toegepast", "note_text": "Tekstlagen: als pixels behouden", "note_vector": "Vectorlagen: als pixels behouden", "note_gradient": "Verlooplagen: als pixels behouden", "note_effect": "Laageffecten (rand): niet toegepast", "note_draft": "Schetslagen: verborgen, zoals bij export uit Clip Studio", "how_h": "Zo zet je een .clip-bestand om naar PNG", "how_1": "Bewaar je werk in Clip Studio Paint zoals altijd (.clip), of download het .clip-bestand uit de cloud, van een vriend of een klant.", "how_2": "Sleep het bestand hierheen. Je ziet de grootte, de lagen en het voorbeeld dat in het bestand is opgeslagen.", "how_3": "Download wat je nodig hebt: een PSD voor Photoshop, Krita, GIMP, Affinity of Photopea, een PNG om te posten of te printen, of alle lagen als PNG-bestanden.", "faq_h": "Vragen", "q1": "Hoe open ik een .clip-bestand zonder Clip Studio Paint?", "a1": ".clip is het eigen formaat van Clip Studio Paint: een container met een kleine database van lagen en de pixels in gecomprimeerde tegels. Andere programma’s openen het niet. Deze pagina leest het in je browser en geeft je standaardbestanden: een PSD met lagen die Photoshop, Krita, GIMP, Affinity Photo en Photopea openen, of een PNG.", "q2": "Is het echt gratis? Is er een maximale grootte?", "a2": "Ja, gratis, op volledige resolutie, zonder watermerk en zonder aanmelden. De enige grens is het geheugen van je computer: heel grote canvassen met veel lagen werken het best in een desktopbrowser.", "q3": "Wat blijft er in de PSD behouden?", "a3": "Laagnamen en volgorde, mappen (open of dicht), zichtbaarheid, dekking, overvloeimodi, uitknippen, transparantievergrendeling en laagmaskers, ook op mappen. De papierkleur en opvullagen worden gewone lagen. Tekst-, vector- en verlooplagen worden pixels, uit het beeld dat Clip Studio in het bestand bewaart. Correctielagen (niveaus, tooncurve…) blijven als lege lagen en worden niet toegepast; laageffecten zoals een rand worden niet getekend. Schetslagen worden verborgen.", "q4": "Worden mijn tekeningen geüpload?", "a4": "Nee. Alles gebeurt in je browser, in JavaScript; er wordt niets naar een server gestuurd. Zodra de pagina geladen is, werkt het zelfs offline.", "q5": "Waarom ziet de PNG er iets anders uit dan in Clip Studio?", "a5": "De PNG wordt door deze pagina uit de lagen getekend. Correctielagen en laageffecten worden niet toegepast, en enkele overvloeimodi (Toevoegen (gloed), Kleur tegenhouden (gloed)) worden benaderd. De PSD bevat alle lagen, de rest pas je aan in je programma.", "q6": "Werkt het met strips, animaties en .cmc-projecten?", "a6": "Elke pagina van een Clip Studio-strip is een eigen .clip-bestand: sleep de pagina’s die je nodig hebt hierheen. Animatietijdlijnen en 3D-objecten worden niet omgezet; de lagen wel.", "q7": "Kan ik een PSD terugzetten naar .clip?", "a7": "Ja, in Clip Studio Paint zelf: Bestand › Openen leest PSD-bestanden met hun lagen.", "foot": "Gratis en open source. Niet verbonden aan Celsys; Clip Studio Paint is hun handelsmerk. Kennis van het formaat uit clip_to_psd, clip_studio_paint_tool en clipstudio.js (MIT).", "src": "Broncode", "or": "of", "home_path": "nl/"};</script>
+<script type="module" src="../../app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Een .clip-bestand omzetten naar PNG", "url": "https://arvtekearn.github.io/clip-convert/nl/clip-naar-png/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "nl", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Zet een .clip-bestand van Clip Studio Paint online om naar PNG: de hele afbeelding op volledige grootte met transparantie, of elke laag als aparte PNG in een ZIP. Gratis, niets geüpload."}</script>
+</body>
+</html>
